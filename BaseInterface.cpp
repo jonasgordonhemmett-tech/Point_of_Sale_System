@@ -1,6 +1,7 @@
 #include "Base.h"
 #include "BaseInterface.h"
 
+// Helper function for getting user input
 template <typename dataType>
 dataType userInput(string messege){
     string inputString;
@@ -266,7 +267,7 @@ void menuTransaction(int customerId, SPass &sPass) {
     enum menuOptions {VIEWCART = 1, VIEWITEMS = 2, ADDITEM = 3, REMOVEITEM = 4, CANCELTRANSACTION = 5, CHECKOUT = 6, EXIT = 0};
     while (valid) {
 
-        int menuOption = userInput<int>("Transaction(1: View cart, 2: view items, 3: Add item, 4: Remove item, 5: Cancel Transaction, 6: Checkout, 0: Exit (Save for later))");
+        int menuOption = userInput<int>("Transaction(1: View cart, 2: view items, 3: Add item, 4: Remove item, 5: Cancel Transaction, 6: Checkout, 0: Exit)");
 
         if (menuOption == VIEWCART) {
             cout << "itemName(ID) quantity $price" << endl;

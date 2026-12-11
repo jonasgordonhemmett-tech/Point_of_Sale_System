@@ -4,5 +4,40 @@
         "name": "Carrot",
         "price": 100,
         "quantity": 12
+    },
+    {
+        "id": 501,
+        "name": "Salmon Delight",
+        "price": 3000,
+        "quantity": 20
+
+    },
+        {
+        "id": 502,
+        "name": "Chicken Crunchies",
+        "price": 1250,
+        "quantity": 18
+
+    },
+    {
+        "id": 503,
+        "name": "Tuna Flakes",
+        "price": 150,
+        "quantity": 20
+
+    },
+    {
+        "id": 504,
+        "name": "Turkey Pate",
+        "price": 2000,
+        "quantity": 25
+
+    },
+    {
+        "id": 505,
+        "name": "Hypoallergenic Kibble",
+        "price": 2500,
+        "quantity": 3
+
     }
 ]
