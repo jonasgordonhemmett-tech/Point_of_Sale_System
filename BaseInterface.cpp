@@ -197,7 +197,7 @@ void menuLogin(SPass& sPass) {
 
     int customerId = -2;
     while (true) {
-        int menuOption = userInput<int>( "Would you like to login?\n(1: Existing account, 2: New account, 3: Logged out)");
+        int menuOption = userInput<int>( "Would you like to log in?\n(1: Use existing account, 2: Create new account, 3: Shop as guest)");
 
         if (menuOption == 1) {
             customerId = menuGetCustomer(sPass);
